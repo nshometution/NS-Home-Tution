@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Request a Home Tutor | NS Home Tuition Hyderabad</title>
+    <title>Book Free Demo | NS Home Tuition Hyderabad</title>
 
-    <meta name="description" content="Request a home tutor in Hyderabad for LKG to 12th class. NS Home Tuition helps parents find suitable tutors based on class, subject, board and location.">
+    <meta name="description" content="Book a free home tuition demo in Hyderabad. NS Home Tuition provides tutors for LKG to 12th class students.">
 
     <style>
         * {
@@ -166,8 +166,7 @@
         }
 
         input,
-        select,
-        textarea {
+        select {
             width: 100%;
             padding: 13px;
             border: 1px solid #ccc;
@@ -176,14 +175,8 @@
             font-family: Arial, Helvetica, sans-serif;
         }
 
-        textarea {
-            min-height: 110px;
-            resize: vertical;
-        }
-
         input:focus,
-        select:focus,
-        textarea:focus {
+        select:focus {
             outline: none;
             border-color: #0066cc;
         }
@@ -324,6 +317,7 @@
 <body>
 
 <!-- BRAND HEADER -->
+
 <header class="topbar">
 
     <div class="topbar-inner">
@@ -338,9 +332,7 @@
 
                 <h1>NS Home Tuition Hyderabad</h1>
 
-                <p>
-                    TRUSTED HOME TUITION SUPPORT
-                </p>
+                <p>TRUSTED HOME TUITION SUPPORT</p>
 
             </div>
 
@@ -364,43 +356,27 @@
 
     </div>
 
-
     <!-- NAVIGATION -->
+
     <nav>
 
         <div class="nav-inner">
 
-            <a href="index.html">
-                Home
-            </a>
+            <a href="index.html">Home</a>
 
-            <a href="request-tutor.html">
-                Request Tutor
-            </a>
+            <a href="request-tutor.html">Request Tutor</a>
 
-            <a href="tutor-registration.html">
-                Register as Tutor
-            </a>
+            <a href="tutor-registration.html">Register as Tutor</a>
 
-            <a href="index.html#classes">
-                Classes
-            </a>
+            <a href="index.html#classes">Classes</a>
 
-            <a href="index.html#subjects">
-                Subjects
-            </a>
+            <a href="index.html#subjects">Subjects</a>
 
-            <a href="index.html#areas">
-                Areas
-            </a>
+            <a href="index.html#areas">Areas</a>
 
-            <a href="index.html#about">
-                About
-            </a>
+            <a href="index.html#about">About</a>
 
-            <a href="index.html#contact">
-                Contact
-            </a>
+            <a href="index.html#contact">Contact</a>
 
         </div>
 
@@ -410,32 +386,30 @@
 
 
 <!-- PAGE HEADER -->
+
 <section class="page-header">
 
-    <h2>
-        Request a Home Tutor
-    </h2>
+    <h2>Book Free Demo</h2>
 
     <p>
-        Fill in the details below. Your tuition requirement
-        will be sent directly to NS Home Tuition Hyderabad
-        through WhatsApp.
+        Book a free demo with NS Home Tuition Hyderabad.
+        Please enter your basic details below.
     </p>
 
 </section>
 
 
-<!-- FORM -->
+<!-- BOOK FREE DEMO FORM -->
+
 <section class="form-section">
 
     <div class="form-box">
 
-        <h3>
-            Student Tuition Requirement
-        </h3>
-
+        <h3>Book Your Free Demo</h3>
 
         <form onsubmit="sendToWhatsApp(); return false;">
+
+            <!-- PARENT NAME -->
 
             <div class="form-group">
 
@@ -452,20 +426,7 @@
             </div>
 
 
-            <div class="form-group">
-
-                <label for="phone">
-                    WhatsApp / Phone Number *
-                </label>
-
-                <input
-                    type="tel"
-                    id="phone"
-                    placeholder="Enter phone number"
-                    required>
-
-            </div>
-
+            <!-- STUDENT CLASS -->
 
             <div class="form-group">
 
@@ -487,14 +448,11 @@
                     <option>3rd Class</option>
                     <option>4th Class</option>
                     <option>5th Class</option>
-
                     <option>6th Class</option>
                     <option>7th Class</option>
                     <option>8th Class</option>
-
                     <option>9th Class</option>
                     <option>10th Class</option>
-
                     <option>11th Class</option>
                     <option>12th Class</option>
 
@@ -503,147 +461,39 @@
             </div>
 
 
-            <div class="form-group">
-
-                <label for="board">
-                    School Board *
-                </label>
-
-                <select id="board" required>
-
-                    <option value="">
-                        Select Board
-                    </option>
-
-                    <option>CBSE</option>
-                    <option>ICSE</option>
-                    <option>Cambridge</option>
-                    <option>State Board</option>
-                    <option>Other</option>
-
-                </select>
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="subject">
-                    Subject Required *
-                </label>
-
-                <input
-                    type="text"
-                    id="subject"
-                    placeholder="Example: Mathematics, Science, English"
-                    required>
-
-            </div>
-
+            <!-- AREA -->
 
             <div class="form-group">
 
                 <label for="location">
-                    Area / Location *
+                    Area *
                 </label>
 
                 <input
                     type="text"
                     id="location"
-                    placeholder="Example: Nizampet, Bachupally, KPHB"
+                    placeholder="Enter your area"
                     required>
 
             </div>
 
 
-            <div class="form-group">
-
-                <label for="days">
-                    Preferred Days
-                </label>
-
-                <input
-                    type="text"
-                    id="days"
-                    placeholder="Example: Monday to Friday">
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="time">
-                    Preferred Time
-                </label>
-
-                <input
-                    type="text"
-                    id="time"
-                    placeholder="Example: 5 PM to 7 PM">
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="tuitionType">
-                    Tuition Type
-                </label>
-
-                <select id="tuitionType">
-
-                    <option value="">
-                        Select Tuition Type
-                    </option>
-
-                    <option>Home Tuition</option>
-                    <option>Online Tuition</option>
-                    <option>Either Home or Online</option>
-
-                </select>
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="budget">
-                    Expected Monthly Fee
-                </label>
-
-                <input
-                    type="text"
-                    id="budget"
-                    placeholder="Example: ₹5,000 per month">
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label for="additional">
-                    Additional Requirements
-                </label>
-
-                <textarea
-                    id="additional"
-                    placeholder="Tell us anything else about the student's requirement"></textarea>
-
-            </div>
-
+            <!-- SUBMIT BUTTON -->
 
             <button
                 type="submit"
                 class="submit-btn">
 
-                Send Tuition Requirement on WhatsApp
+                Book Free Demo
 
             </button>
 
 
             <p class="whatsapp-note">
-                Your details will open in WhatsApp
-                and you can send the requirement directly.
+
+                Your details will open directly in WhatsApp.
+                Please press Send to submit your enquiry.
+
             </p>
 
         </form>
@@ -654,22 +504,19 @@
 
 
 <!-- INFORMATION -->
+
 <section class="info-section">
 
     <div class="info-grid">
 
         <div class="info-card">
 
-            <div class="icon">
-                📝
-            </div>
+            <div class="icon">📝</div>
 
-            <h3>
-                1. Send Requirement
-            </h3>
+            <h3>1. Send Requirement</h3>
 
             <p>
-                Tell us what type of tutor you need.
+                Share your basic tuition requirement with us.
             </p>
 
         </div>
@@ -677,13 +524,9 @@
 
         <div class="info-card">
 
-            <div class="icon">
-                👨‍🏫
-            </div>
+            <div class="icon">👨‍🏫</div>
 
-            <h3>
-                2. Tutor Matching
-            </h3>
+            <h3>2. Tutor Matching</h3>
 
             <p>
                 We look for a suitable tutor based
@@ -695,13 +538,9 @@
 
         <div class="info-card">
 
-            <div class="icon">
-                🤝
-            </div>
+            <div class="icon">🤝</div>
 
-            <h3>
-                3. Connect
-            </h3>
+            <h3>3. Connect</h3>
 
             <p>
                 We coordinate with the parent and
@@ -716,6 +555,7 @@
 
 
 <!-- BACK HOME -->
+
 <div class="back-home">
 
     <a class="home-btn" href="index.html">
@@ -726,15 +566,12 @@
 
 
 <!-- FOOTER -->
+
 <footer>
 
-    <h3>
-        NS Home Tuition Hyderabad
-    </h3>
+    <h3>NS Home Tuition Hyderabad</h3>
 
-    <p>
-        📞 9505805695
-    </p>
+    <p>📞 9505805695</p>
 
     <p>
         Home tuition support for LKG to 12th class
@@ -751,81 +588,35 @@
 </footer>
 
 
+<!-- WHATSAPP SCRIPT -->
+
 <script>
 
 function sendToWhatsApp() {
 
     var parentName =
-        document.getElementById("parentName").value;
-
-    var phone =
-        document.getElementById("phone").value;
+        document.getElementById("parentName").value.trim();
 
     var studentClass =
         document.getElementById("studentClass").value;
 
-    var board =
-        document.getElementById("board").value;
-
-    var subject =
-        document.getElementById("subject").value;
-
     var location =
-        document.getElementById("location").value;
-
-    var days =
-        document.getElementById("days").value;
-
-    var time =
-        document.getElementById("time").value;
-
-    var tuitionType =
-        document.getElementById("tuitionType").value;
-
-    var budget =
-        document.getElementById("budget").value;
-
-    var additional =
-        document.getElementById("additional").value;
+        document.getElementById("location").value.trim();
 
 
     var message =
-        "🏠 *NEW HOME TUITION REQUIREMENT*" +
+        "🏠 *NEW FREE DEMO REQUEST*" +
 
         "\n\n" +
 
         "👤 *Parent Name:* " +
         parentName +
 
-        "\n📞 *Parent Phone:* " +
-        phone +
-
         "\n🎓 *Student Class:* " +
         studentClass +
 
-        "\n📚 *Board:* " +
-        board +
-
-        "\n📖 *Subject:* " +
-        subject +
-
         "\n📍 *Area:* " +
-        location +
-
-        "\n📅 *Preferred Days:* " +
-        days +
-
-        "\n⏰ *Preferred Time:* " +
-        time +
-
-        "\n🏠 *Tuition Type:* " +
-        tuitionType +
-
-        "\n💰 *Expected Fee:* " +
-        budget +
-
-        "\n📝 *Additional Requirement:* " +
-        additional;
+        location;
 
 
     var whatsappURL =
